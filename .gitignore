@@ -1,0 +1,61 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Additional recommended ignores ###
+# Java build / binary / logs
+*.class
+*.jar
+*.war
+*.ear
+*.log
+logs/
+hs_err_pid*
+
+# IDE/editor dirs and system files
+.DS_Store
+Thumbs.db
+
+# IntelliJ project files already covered but keep common patterns
+*.iml
+
+# OS files
+# (Windows/Linux/Mac cache/temp)
+*.log
+
+# Keep mvnw and maven wrapper tracked; ignore build output (target is already ignored above)
+
+# Environment / credentials
+.env
+*.env
+
